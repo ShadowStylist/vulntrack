@@ -1,0 +1,7 @@
+Plugin ID,CVE,Risk,Host,Protocol,Port,Name,Solution
+900001,,Critical,192.0.2.10,tcp,445,Sample: unsupported operating system,Upgrade to a supported version
+900002,,High,192.0.2.10,tcp,443,Sample: outdated web server,Install the latest update
+900002,,High,192.0.2.20,tcp,443,Sample: outdated web server,Install the latest update
+900003,,Medium,192.0.2.10,tcp,443,Sample: self-signed certificate,Use a certificate from a trusted authority
+900004,,Low,192.0.2.20,tcp,22,Sample: weak SSH algorithm enabled,Disable the weak algorithm
+900005,,None,192.0.2.20,tcp,0,Sample: scan information,
